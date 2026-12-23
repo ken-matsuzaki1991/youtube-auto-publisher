@@ -1,0 +1,45 @@
+{
+  "snapshot_at": "2026-12-23T14:58:54.510927+09:00",
+  "files": [
+    {
+      "file": "monitor.py",
+      "sha256": "0ce143b6dc9b22d9647cc79fe59b4d5e493dff46185894e86d6a0d8c0bef76f8",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "lib_instagram.py",
+      "sha256": "a605ddd581285f83eeba06fa913964b9b417c4141e59cf2d794f08ec5c52437a",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "lib_facebook.py",
+      "sha256": "25941860b338d7550f1b81bba7f3fc3c0723f4773598c5d1533fa53363083b05",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "lib_youtube.py",
+      "sha256": "a2c055791b5dd9b11c74947b3101e99a3ec3a3cc5d8c9a36e95fb9fb70af65f0",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "dropbox_sync.py",
+      "sha256": "183669e746aebbb1ca6a23303a2f29a0352796b7d0d95cd3c4bcdae4218fc3d5",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "schedule_shorts_upload.py",
+      "sha256": "b9a69fee1d06d29e04a56177e3939eb21ec0512b37580a7b434101c36ca7aacc",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "get_youtube_token.py",
+      "sha256": "c35c6ba174b730a8b8b7ff263e89a15865306d7ac9cd33de29a965da6dc86cb7",
+      "source": "production snapshot; unchanged"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "b7741321bc5135361302d79a4313057b8bf63c97541b4c339286cb5bcde97925",
+      "source": "production snapshot; unchanged"
+    }
+  ]
+}

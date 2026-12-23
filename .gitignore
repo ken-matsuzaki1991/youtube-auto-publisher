@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*token*.json
+*secret*.json
+state.json*
+synced_uploads.json*
+*.bak*
+*.log
+*.mp4
+*.mov
+*.m4v
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
